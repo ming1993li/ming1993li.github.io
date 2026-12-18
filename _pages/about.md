@@ -49,6 +49,8 @@ Cited Paper), 1 PR, 1 ICME, 1 IJAS) and 31 other-author papers (3 ICML, 3 NeurIP
 
 <ul style="width: auto; height: 300px; overflow: auto">
 
+  <li> <b>[Dec. 2026]</b> One paper is accepted by ICLR 2027. Congratulations to Tailai!
+  
   <li> <b>[Dec. 2026]</b> Two papers are accepted by AAAI 2027. Congratulations to Yansong!
 
   <li> <b>[Sep. 2026]</b> Four papers are accepted by NeurIPS 2026. Congratulations to Xiaoce, Yiming, Erdemt, and Ruiting!
